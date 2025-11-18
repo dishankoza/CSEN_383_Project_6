@@ -12,4 +12,4 @@ If the compile succeeds, an executable named `project6` will be created.
 ```
 ./project6
 ```
-And then give input to the terminal for the child 0
+And then give input messages to the terminal for the child 0
